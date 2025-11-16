@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Website with Slider</title>
+  <link rel="stylesheet" href="webpage.css">
+  <link rel="icon" href="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg">
+
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="container">
+      <h3>MyWebsite</h3>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- IMAGE SLIDER -->
+  <div class="slider" id="home">
+
+    <div class="slides fade">
+      <img src="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg">
+    </div>
+
+    <div class="slides fade">
+      <img src="https://images.pexels.com/photos/123335/pexels-photo-123335.jpeg">
+    </div>
+
+    <div class="slides fade">
+      <img src="https://images.pexels.com/photos/572056/pexels-photo-572056.jpeg">
+    </div>
+
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to our website!  
+      We provide simple, stylish, and modern web designs using HTML, CSS, and JavaScript.  
+      Our goal is to make web creation easy and beautiful for everyone.
+    </p>
+
+
+    <hr>
+    
+    
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+      <div class="service-box">
+        <h3>Web Design</h3>
+        <p>We create beautiful and responsive website layouts.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>UI Components</h3>
+        <p>Sliders, cards, galleries, animations, and more.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Blogger Templates</h3>
+        <p>Custom themes fully optimized for Blogger platform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 MyWebsite | All Rights Reserved
+  </footer>
+
+    <script src="webpage.js"></script>
+</body>
+</html>
